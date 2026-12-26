@@ -1,0 +1,3 @@
+[![make.fun](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2.svg)](https://make.fun/c/u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2)
+[![rank](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2/Kikuk00/makefun-u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2/rank.svg)](https://make.fun/c/u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2)
+[![reward](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2/Kikuk00/makefun-u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2/reward.svg)](https://make.fun/c/u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2)
